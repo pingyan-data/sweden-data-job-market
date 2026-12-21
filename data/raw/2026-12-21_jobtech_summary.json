@@ -1,0 +1,3418 @@
+[
+  {
+    "id": "31876946",
+    "headline": "Data Engineer (Retail Portfolio Management)",
+    "employer": "NDP IT AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-19",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"ai engineer\"",
+      "\"machine learning engineer\"",
+      "mlops",
+      "dataingenjör"
+    ],
+    "match_count": 5
+  },
+  {
+    "id": "31879130",
+    "headline": "Data Engineer inom Microsoft Fabric och Data & AI",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Malmö",
+    "occupation": "Civilingenjör, systemutveckling",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"data analyst\"",
+      "\"analytics engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 4
+  },
+  {
+    "id": "31808595",
+    "headline": "Data Engineer inom Microsoft Fabric och Data & AI",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-03",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi analyst\"",
+      "\"bi-utvecklare\"",
+      "dataingenjör"
+    ],
+    "match_count": 4
+  },
+  {
+    "id": "31855389",
+    "headline": "Senior AI & Data Engineer",
+    "employer": "NXT Interim Göteborg AB",
+    "municipality": "Jönköping",
+    "occupation": "Civilingenjör, systemutveckling",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"data engineer\"",
+      "\"ai engineer\""
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31811685",
+    "headline": "Senior Data Scientist",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-03",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "mlops",
+      "dataanalytiker"
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31773376",
+    "headline": "Senior Data Scientist",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "mlops",
+      "dataanalytiker"
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31852945",
+    "headline": "Data Analyst",
+    "employer": "Sitoo AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31805470",
+    "headline": "Data Engineer to ALTEN IT Stockholm",
+    "employer": "Alten Sverige Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-02",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "mlops",
+      "dataingenjör"
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31633956",
+    "headline": "Senior Data Platform Engineer",
+    "employer": "Sinch Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-22",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"data platform engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 3
+  },
+  {
+    "id": "31869791",
+    "headline": "Aspirant inom BI-utveckling",
+    "employer": "Svenska Kraftnät",
+    "municipality": "Sundbyberg",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31851378",
+    "headline": "Data Scientist / AI Engineer",
+    "employer": "Agile Resources AB",
+    "municipality": "Jönköping",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"ai engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31834313",
+    "headline": "Senior Data Scientist  B2B Decision Analytics & Predictive Modelling",
+    "employer": "Veritaz AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"decision scientist\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31833155",
+    "headline": "Senior Data Scientist – B2B Decision Analytics & Predictive Modelling",
+    "employer": "Veritaz AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"decision scientist\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31819621",
+    "headline": "Senior Data Scientist",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31794980",
+    "headline": "FinOps Engineer",
+    "employer": "Framtiden i Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Systemanalytiker/Systemutredare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-30",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"data analyst\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31768339",
+    "headline": "Senior Data Scientist",
+    "employer": "True Software Scandinavia AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-23",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31679542",
+    "headline": "Data Engineer",
+    "employer": "Eccera Professionals AB",
+    "municipality": "Göteborg",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-03",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\"",
+      "\"data engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31880164",
+    "headline": "Data engineer, BI- utvecklare",
+    "employer": "Skatteverket",
+    "municipality": "Göteborg",
+    "occupation": "Data Warehouse specialist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31878865",
+    "headline": "Data Engineer & Analyst – Data Quality, Pipelines & Business Insights",
+    "employer": "Veritaz AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31877823",
+    "headline": "Data Engineer - Senior",
+    "employer": "Bumbli Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-20",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31872750",
+    "headline": "Data Engineer / BI-utvecklare inom inköpsanalys",
+    "employer": "Agile Resources AB",
+    "municipality": "Göteborg",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31866306",
+    "headline": "Senior data engineer inom datalager och ETL",
+    "employer": "Agile Resources AB",
+    "municipality": "Solna",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31861448",
+    "headline": "Data Engineer med Python- och AI/ML-kompetens",
+    "employer": "Quattro Bemanning & Rekrytering AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31859709",
+    "headline": "Databricks Specialist till Malmö",
+    "employer": "Knowit Aktiebolag (publ)",
+    "municipality": "Malmö",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31843913",
+    "headline": "Data Engineer till ett innovativt bolag inom data, AI och marknadsföring!",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31842698",
+    "headline": "Data Engineer IoT Time Series",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Norrköping",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31842674",
+    "headline": "Data Engineer Medallion Lakehouse",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31840345",
+    "headline": "Can you can turn complex data challenges into seamless, scalable solutions?",
+    "employer": "Cegal Sverige AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31840339",
+    "headline": "AI & Data Engineer | Early Career Program",
+    "employer": "Ericsson AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31839178",
+    "headline": "Data Engineer / BI-utvecklare  Python, SQL och AI",
+    "employer": "TO Be Done AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-10",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31829534",
+    "headline": "Data Engineer/Microsoft Fabric- konsult till ledande IT-konsultbolag",
+    "employer": "Bravura Sverige AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-08",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31825871",
+    "headline": "Lead Data Engineer, Recommerce",
+    "employer": "Vend Marketplaces AB",
+    "municipality": "Stockholm",
+    "occupation": "Fullstack-utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-08",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"analytics engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31824114",
+    "headline": "Machine Learning Engineer",
+    "employer": "AFRY AB",
+    "municipality": "Malmö",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"machine learning engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31824116",
+    "headline": "Machine Learning Engineer",
+    "employer": "AFRY AB",
+    "municipality": "Malmö",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"machine learning engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31824117",
+    "headline": "Machine Learning Engineer",
+    "employer": "AFRY AB",
+    "municipality": "Malmö",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"machine learning engineer\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31816844",
+    "headline": "Senior Data Engineer - 21167",
+    "employer": "Veritaz AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31803214",
+    "headline": "Data Engineer Cloud & Automation",
+    "employer": "NDP IT AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-02",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31800095",
+    "headline": "Senior Data Engineer",
+    "employer": "Oneflow AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-01",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31790458",
+    "headline": "Data Engineer AWS",
+    "employer": "NDP IT AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-29",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31783904",
+    "headline": "Data Engineer  Databricks & AWS Platform - 21070",
+    "employer": "Veritaz AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31782660",
+    "headline": "Senior Data Engineer",
+    "employer": "Dynavox Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31780260",
+    "headline": "Data Engineer till PayEx – Var med och forma framtidens analysdataplattform",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31771660",
+    "headline": "Data Engineer med intresse för Databricks",
+    "employer": "Knowit Aktiebolag (publ)",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31760579",
+    "headline": "Senior Data Engineer - Uppsala",
+    "employer": "Castra Group AB",
+    "municipality": "Uppsala",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-20",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31760551",
+    "headline": "Senior Data Engineer - Västerås",
+    "employer": "Castra Group AB",
+    "municipality": "Västerås",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-20",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31740564",
+    "headline": "Data Engineer",
+    "employer": "Charlie AB",
+    "municipality": "Stockholm",
+    "occupation": "Affärskonsult, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31729756",
+    "headline": "Data Engineer – AI & Cloud till Knowit i Stockholm",
+    "employer": "Knowit Aktiebolag (publ)",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31725489",
+    "headline": "Data Engineer - Göteborg",
+    "employer": "Kraftsam Rekrytering & Bemanning AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31725341",
+    "headline": "Data Engineer - Stockholm",
+    "employer": "Kraftsam Rekrytering & Bemanning AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31721509",
+    "headline": "GraphDB Specialist / Data Engineer  Neo4j & Knowledge Graph (Göteborg)",
+    "employer": "Click to Hire AB",
+    "municipality": null,
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-12",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31682119",
+    "headline": "Data Engineer till konsultbolag i Stockholm",
+    "employer": "InterAgent AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31668727",
+    "headline": "Data Engineer till JM, Solna",
+    "employer": "Level Recruitment AB",
+    "municipality": "Solna",
+    "occupation": "IT-strateg",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-31",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"data analyst\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31632295",
+    "headline": "Senior Data Engineer till Capio Göteborg",
+    "employer": "Capio Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-22",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31487768",
+    "headline": "Business Analyst - Data & Analytics",
+    "employer": "Fastighets AB Balder",
+    "municipality": "Göteborg",
+    "occupation": "Affärsanalytiker/Business analyst",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-09-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31396231",
+    "headline": "Data Engineer – Microsoft Fabric / Azure",
+    "employer": "Happy Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-08-25",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31292698",
+    "headline": "Senior Data Engineer",
+    "employer": "Edge of Talent AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-07-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31247659",
+    "headline": "Senior Data Engineer / Databricks Champion",
+    "employer": "EdZa AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-07-03",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31880898",
+    "headline": "Data Analyst",
+    "employer": "markley Konsult AB",
+    "municipality": "Malmö",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31844305",
+    "headline": "Technical Analyst / Data Analyst",
+    "employer": "UNIK Resurs i Sverige AB",
+    "municipality": "Finspång",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31843794",
+    "headline": "UX Data Analyst Experimentation",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Västerås",
+    "occupation": "Webbanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31822906",
+    "headline": "Growth Data Analyst",
+    "employer": "BookBeat AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31820577",
+    "headline": "Associate Data Analyst & Steward",
+    "employer": "Aktiebolaget Electrolux",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31782548",
+    "headline": "Senior Data Analyst",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31773322",
+    "headline": "Lead Data Analyst",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31424128",
+    "headline": "Data Analyst for food delivery platform",
+    "employer": "Hotmat.se Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-09-01",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31842708",
+    "headline": "Analytics Engineer Finance Metrics",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"analytics engineer\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31798932",
+    "headline": "Analytics Engineer",
+    "employer": "Södra Skogsägarna ekonomisk förening",
+    "municipality": "Varberg",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-01",
+    "remote_work": null,
+    "matched_queries": [
+      "\"analytics engineer\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31882071",
+    "headline": "Senior AI Engineer, fordonssystem – Göteborg",
+    "employer": "Lynqa AB",
+    "municipality": "Göteborg",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31831283",
+    "headline": "AI Architect till Ictech Göteborg",
+    "employer": "Ictech Göteborg AB",
+    "municipality": "Göteborg",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31691918",
+    "headline": "Senior AI Engineer till Axfood IT",
+    "employer": "ANTS Akademiskt Nätverk av Tekniska Studenter AB",
+    "municipality": "Stockholm",
+    "occupation": "Backend-utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-05",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31667316",
+    "headline": "AI Engineer",
+    "employer": "Redeploy AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-30",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31665420",
+    "headline": "SENIOR AI ENGINEER, SEARCH",
+    "employer": "Q Innovations Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-30",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31665366",
+    "headline": "SENIOR AI ENGINEER, PERSONALIZATION",
+    "employer": "Q Innovations Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-30",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31665063",
+    "headline": "SENIOR AI ENGINEER, AI SYSTEMS",
+    "employer": "Q Innovations Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-30",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31611584",
+    "headline": "Senior AI Engineer",
+    "employer": "Iver Accelerate AB",
+    "municipality": "Linköping",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-19",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31588387",
+    "headline": "Senior AI Engineer",
+    "employer": "Iver Accelerate AB",
+    "municipality": "Malmö",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31587974",
+    "headline": "Senior AI Engineer",
+    "employer": "Iver Accelerate AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31515410",
+    "headline": "Founding AI Engineer",
+    "employer": "Spiich Labs AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-09-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31726051",
+    "headline": "Machine Learning Engineer - Göteborg",
+    "employer": "Kraftsam Rekrytering & Bemanning AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31725891",
+    "headline": "Machine Learning Engineer - Stockholm",
+    "employer": "Kraftsam Rekrytering & Bemanning AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-13",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31343756",
+    "headline": "Machine Learning Engineer ",
+    "employer": "Modulai AB",
+    "municipality": "Stockholm",
+    "occupation": "Civilingenjör, systemutveckling",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-08-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31290290",
+    "headline": "Computer Vision / Machine Learning Engineer",
+    "employer": "ManoMotion AB",
+    "municipality": "Stockholm",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-23",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\"",
+      "mlops"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31784192",
+    "headline": "Senior Data Platform Engineer",
+    "employer": "Agile Resources AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data platform engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31783937",
+    "headline": "Data Platform Engineer  Databricks & AWS - 21053",
+    "employer": "Veritaz AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data platform engineer\"",
+      "dataingenjör"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31876184",
+    "headline": "Dataanalytiker till Eskilstuna kommun",
+    "employer": "Eskilstuna kommun",
+    "municipality": "Eskilstuna",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\"",
+      "dataanalytiker"
+    ],
+    "match_count": 2
+  },
+  {
+    "id": "31874566",
+    "headline": "Data Scientist to work in our research infrastructure NAD+",
+    "employer": "Riksarkivet",
+    "municipality": "Stockholm",
+    "occupation": "IT-tekniker/Datatekniker",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31869361",
+    "headline": "Data Scientist",
+    "employer": "Inspektionen För Vård och Omsorg",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31864485",
+    "headline": "Mjukvaruutvecklare / Data Scientist till kund inom försvarsindustrin",
+    "employer": "Job Solution Sweden Consulting AB",
+    "municipality": "Linköping",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31853127",
+    "headline": "Krafthandlare",
+    "employer": "Tekniska verken i Linköping AB (publ)",
+    "municipality": "Linköping",
+    "occupation": "Civilingenjör, teknisk fysik",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31844839",
+    "headline": "Business Analysist",
+    "employer": "Celsus Engineering AB",
+    "municipality": "Solna",
+    "occupation": "Affärsanalytiker/Business analyst",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842772",
+    "headline": "Data Scientist Pricing Optimisation",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31841832",
+    "headline": "Swedish House of Finance is looking for a  Data Scientist / Developer",
+    "employer": "Handelshögskolan i Stockholm",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31834452",
+    "headline": "Senior Data Scientist  Computer Vision, PyTorch & AI/ML",
+    "employer": "Hykmann Global Business Solutions AB",
+    "municipality": "Göteborg",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31830306",
+    "headline": "Mjukvaruutvecklare / Data Scientist",
+    "employer": "NDP IT AB",
+    "municipality": "Linköping",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31817736",
+    "headline": "Data Scientist - Credit",
+    "employer": "Anyfin AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31773086",
+    "headline": "Stock Sales Support",
+    "employer": "J2 Sourcing AB",
+    "municipality": "Malmö",
+    "occupation": "Företagssäljare",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31765239",
+    "headline": "Data Scientist",
+    "employer": "13x Sverige AB",
+    "municipality": "Malmö",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-23",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31883536",
+    "headline": "Senior Data Engineer – Software Engineering & Cloud",
+    "employer": "SwedQ AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31871811",
+    "headline": "Data Engineer till AcadeMedia, Stockholm",
+    "employer": "TNG Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Civilingenjör, systemutveckling",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31870507",
+    "headline": "Data Engineer Skövde",
+    "employer": "Nexer AB",
+    "municipality": "Skövde",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31862780",
+    "headline": "Data Engineer till enheten för Datastyrning i Göteborg",
+    "employer": "Försäkringskassan",
+    "municipality": "Göteborg",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31862778",
+    "headline": "Data Engineer till enheten för Datastyrning i Luleå",
+    "employer": "Försäkringskassan",
+    "municipality": "Luleå",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31862776",
+    "headline": "Data Engineer till enheten för Datastyrning i Sundsvall",
+    "employer": "Försäkringskassan",
+    "municipality": "Sundsvall",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31852497",
+    "headline": "Senior Data Engineer",
+    "employer": "Castra Group AB",
+    "municipality": "Göteborg",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31844217",
+    "headline": "Fullstack Data Engineer",
+    "employer": "Deploja AB",
+    "municipality": "Solna",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842878",
+    "headline": "Geospatial Data Engineer Network Planning",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Örebro",
+    "occupation": "GIS-utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31841572",
+    "headline": "Data Engineer inom GCP och Power BI",
+    "employer": "Agile Resources AB",
+    "municipality": "Stockholm",
+    "occupation": "Devops utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31841570",
+    "headline": "Data Engineer",
+    "employer": "Agile Resources AB",
+    "municipality": "Malmö",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31827010",
+    "headline": "Senior Data Engineer",
+    "employer": "Baronit AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-08",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31824444",
+    "headline": "Spontanansökan -> Data Engineer",
+    "employer": "Black Sheep Recruitment AB",
+    "municipality": "Stockholm",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31815055",
+    "headline": "Data Engineer",
+    "employer": "Sigma Industry Evolution AB",
+    "municipality": "Malmö",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31814507",
+    "headline": "Data Engineer",
+    "employer": "Sigma Industry Evolution AB",
+    "municipality": "Malmö",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31784262",
+    "headline": "Senior Data Engineer | Microsoft Azure",
+    "employer": "Avanade Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Affärskonsult, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31784256",
+    "headline": "Junior Data Engineer",
+    "employer": "Avanade Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Affärskonsult, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31781768",
+    "headline": "ML Engineer - Maps Data",
+    "employer": "Rode Venture AB",
+    "municipality": "Malmö",
+    "occupation": "Informationsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31777774",
+    "headline": "Senior Data Engineer",
+    "employer": "Castra Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-25",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31741630",
+    "headline": "Data Engineer",
+    "employer": "Sigma Industry Evolution AB",
+    "municipality": "Malmö",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31706295",
+    "headline": "Data Engineer",
+    "employer": "Gears of Leo AB",
+    "municipality": "Stockholm",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31613428",
+    "headline": "Data Engineer",
+    "employer": "Eccera Professionals AB",
+    "municipality": "Göteborg",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-19",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31292627",
+    "headline": "IT Data Platform Architect - BST GI",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Ludvika",
+    "occupation": "IT-arkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31291756",
+    "headline": "IT Data Engineer - BST GI",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Ludvika",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-24",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31274667",
+    "headline": "AI & Data Project Manager",
+    "employer": "Edge of Talent AB",
+    "municipality": "Stockholm",
+    "occupation": "Projektledare, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31874994",
+    "headline": "Quality Assurance Manager ",
+    "employer": "Leoware Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Systemtestare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31872736",
+    "headline": "Senior Data/Business Analyst – AMLR",
+    "employer": "Agile Resources AB",
+    "municipality": "Stockholm",
+    "occupation": "Affärsanalytiker/Business analyst",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31852851",
+    "headline": "Junior Product Data Analyst/Engineer",
+    "employer": "Friday Väst AB",
+    "municipality": "Malmö",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31843272",
+    "headline": "Compensation Data Analyst",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "HR-controller",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31819611",
+    "headline": "Supporttekniker",
+    "employer": "AIONSI Technologies AB",
+    "municipality": "Sundbyberg",
+    "occupation": "Supporttekniker IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31679802",
+    "headline": "Credit Analyst",
+    "employer": "Northmill Bank AB",
+    "municipality": "Stockholm",
+    "occupation": "Finansanalytiker",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-11-03",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data analyst\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31880494",
+    "headline": "Informationsarkitekt till UR i Stockholm",
+    "employer": "TNG Group AB",
+    "municipality": "Stockholm",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"analytics engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31780513",
+    "headline": "Analytics Engineer in-house",
+    "employer": "Netlight Consulting AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-01",
+    "remote_work": null,
+    "matched_queries": [
+      "\"analytics engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31865060",
+    "headline": "AI Engineer till växande teknikbolag",
+    "employer": "Framtiden i Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31858829",
+    "headline": "AI & Digital Solutions Engineer to ABB Motors & Generators",
+    "employer": "ABB AB",
+    "municipality": "Västerås",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31845322",
+    "headline": "AI Creative Technologist / Generative AI Engineer",
+    "employer": "Agile Resources AB",
+    "municipality": "Stockholm",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-12",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842654",
+    "headline": "AI Engineer Retrieval Knowledge Systems",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Borås",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31838395",
+    "headline": "Applied AI Engineer",
+    "employer": "Tata Technologies Nordics AB",
+    "municipality": "Göteborg",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-10",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31804975",
+    "headline": "Software/AI engineer",
+    "employer": "DIZAYEE SOLUTIONS AB",
+    "municipality": "Trollhättan",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-02",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31784279",
+    "headline": "AI Engineer  Microsoft Copilot, Copilot Studio & Generativ AI",
+    "employer": "Avanade Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Affärskonsult, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31723861",
+    "headline": "AI Engineer",
+    "employer": "Nexer Telescope AB",
+    "municipality": "Lund",
+    "occupation": "Systemutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-12",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31706232",
+    "headline": "AI-Engineer till Ledande Tjänsteföretag",
+    "employer": "Friday Väst AB",
+    "municipality": "Stockholm",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31702273",
+    "headline": "Project Manager – AI & Business Systems",
+    "employer": "Norrminds AB",
+    "municipality": "Linköping",
+    "occupation": "Projektledare, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31702271",
+    "headline": "AI Engineer",
+    "employer": "Norrminds AB",
+    "municipality": "Linköping",
+    "occupation": "Applikationsutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31682131",
+    "headline": "AI-Engineer till konsultbolag i Stockholm",
+    "employer": "InterAgent AB",
+    "municipality": "Stockholm",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-04",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31657050",
+    "headline": "Senior AI Engineer - Center of Excellence",
+    "employer": "Columbus Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Systemarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-28",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31605948",
+    "headline": "Senior AI Engineer, User Intelligence",
+    "employer": "Q Innovations Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-10-16",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31256366",
+    "headline": "Senior AI Engineer",
+    "employer": "Workday Sweden Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Backend-utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-07",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31224582",
+    "headline": "AI Lead / AI Engineer – var med och driv vår AI-satsning",
+    "employer": "Knowit Aktiebolag (publ)",
+    "municipality": "Örebro",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-06-29",
+    "remote_work": null,
+    "matched_queries": [
+      "\"ai engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31852635",
+    "headline": "Machine Learning Engineer",
+    "employer": "Etraveli Group AB",
+    "municipality": "Göteborg",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842736",
+    "headline": "Machine Learning Engineer Demand Forecasting",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Göteborg",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31765350",
+    "headline": "Machine Learning Engineer",
+    "employer": "13x Sverige AB",
+    "municipality": "Malmö",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-23",
+    "remote_work": null,
+    "matched_queries": [
+      "\"machine learning engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31881483",
+    "headline": "Research Scientist",
+    "employer": "Camurus AB",
+    "municipality": "Lund",
+    "occupation": "Analytisk kemist",
+    "occupation_field": "Naturvetenskap",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"research scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31855321",
+    "headline": "Flow battery expert - Research Scientist",
+    "employer": "Rivus AB",
+    "municipality": "Göteborg",
+    "occupation": "Kemiingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"research scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31584064",
+    "headline": "Research Scientist for Power Electronics",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Västerås",
+    "occupation": "Forskningsingenjör, el-tele",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-12",
+    "remote_work": null,
+    "matched_queries": [
+      "\"research scientist\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31866266",
+    "headline": "AI Platform Engineer",
+    "employer": "Geely Europe Innovation and Collaboration AB",
+    "municipality": "Göteborg",
+    "occupation": "Produktägare, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"data platform engineer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31838555",
+    "headline": "BI Developer – Health Data for Research",
+    "employer": "Veritaz AB",
+    "municipality": "Linköping",
+    "occupation": "Databasutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-10",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi developer\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31882180",
+    "headline": "BI-utvecklare - Datalager och SSAS Tabular till Sussa Data och Analys",
+    "employer": "REGION NORRBOTTEN",
+    "municipality": "Luleå",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31880783",
+    "headline": "BI-utvecklare inom datalager och SSAS Tabular till Sussa.",
+    "employer": "REGION ÖREBRO LÄN",
+    "municipality": "Örebro",
+    "occupation": "Databastekniker",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31879198",
+    "headline": "BI-utvecklare inom datalager och SSAS Tabular till Sussa",
+    "employer": "REGION DALARNA",
+    "municipality": "Falun",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31878285",
+    "headline": "BI-utvecklare inom datalager och SSAS Tabular till Sussa",
+    "employer": "REGION VÄSTERNORRLAND",
+    "municipality": "Sundsvall",
+    "occupation": "Systemförvaltare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31878239",
+    "headline": "BI-utvecklare inom datalager och SSAS Tabular till Sussa ",
+    "employer": "REGION VÄSTERBOTTEN",
+    "municipality": "Umeå",
+    "occupation": "Processansvarig, ITIL",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31877967",
+    "headline": "BI-utvecklare – datalager och SSAS Tabular till Sussa Data och Analys",
+    "employer": "REGION BLEKINGE",
+    "municipality": "Karlskrona",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31864311",
+    "headline": "BI-utvecklare med intresse för Data Engineering",
+    "employer": "Statens Jordbruksverk",
+    "municipality": "Jönköping",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31852220",
+    "headline": "BI & Data Platform Specialist – var med och bygg framtidens dataplattform!",
+    "employer": "Roi Rekrytering Sverige AB",
+    "municipality": "Malmö",
+    "occupation": "Finansiell controller",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31707094",
+    "headline": "BI-utvecklare till innovativt Managementbolag",
+    "employer": "Friday Väst AB",
+    "municipality": "Göteborg",
+    "occupation": "Affärsanalytiker/Business analyst",
+    "occupation_field": "Administration, ekonomi, juridik",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "\"bi-utvecklare\""
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31864980",
+    "headline": "Erfaren datakonsult till expansivt techkonsultbolag!",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "IT-tekniker/Datatekniker",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-17",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31858246",
+    "headline": "AI Product Owner - Försvarsindustrin",
+    "employer": "Eccera Professionals AB",
+    "municipality": "Solna",
+    "occupation": "Verksamhetskonsult, IT",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31853737",
+    "headline": "AI Platform Engineer to Swedbank’s Group AI Accelerator",
+    "employer": "Swedbank AB",
+    "municipality": "Sundbyberg",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31852717",
+    "headline": "MLOps Engineer till AI/ML-plattformteam",
+    "employer": "Skatteverket",
+    "municipality": "Göteborg",
+    "occupation": "Devops utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31851037",
+    "headline": "AI-konsult  bildanalys, datorseende och prognoser (Umeå)",
+    "employer": "Soros Consulting AB",
+    "municipality": "Umeå",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31851069",
+    "headline": "AI-specialist  maskininlärning och generativ AI (Umeå)",
+    "employer": "Soros Consulting AB",
+    "municipality": "Umeå",
+    "occupation": "Data scientist",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31847188",
+    "headline": "AI Solution Engineer",
+    "employer": "EPAM Systems (Nordic) AB",
+    "municipality": "Göteborg",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842794",
+    "headline": "MLOps Engineer Edge Deployment",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Norrköping",
+    "occupation": "Devops utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31829660",
+    "headline": "Erfaren AI & Data Architect",
+    "employer": "Softhouse Nordic AB",
+    "municipality": "Uppsala",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-08",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31829645",
+    "headline": "AI/ML Engineer",
+    "employer": "Softhouse Nordic AB",
+    "municipality": "Uppsala",
+    "occupation": "Mjukvaruutvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-08",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31824547",
+    "headline": "Postdoktor i artificiell intelligens och djupinlärning",
+    "employer": "Högskolan i Gävle",
+    "municipality": "Gävle",
+    "occupation": "Postdoktor/Postdoc",
+    "occupation_field": "Pedagogik",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31770787",
+    "headline": "AI ARCHITECT TILL NEXER INSIGHT",
+    "employer": "Nexer Recruit AB",
+    "municipality": "Malmö",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31284834",
+    "headline": "AI Enablement Engineer",
+    "employer": "Xensam AB",
+    "municipality": "Stockholm",
+    "occupation": "Backend-utvecklare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-20",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31240943",
+    "headline": "Lead AI Architect",
+    "employer": "Iver Accelerate AB",
+    "municipality": "Göteborg",
+    "occupation": "IT-arkitekt/Lösningsarkitekt",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-07-02",
+    "remote_work": null,
+    "matched_queries": [
+      "mlops"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31876244",
+    "headline": "Treasury Digital Specialist",
+    "employer": "Volvo Business Services Aktiebolag",
+    "municipality": "Göteborg",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31875508",
+    "headline": "Business Intelligence Analyst",
+    "employer": "SAAB Aktiebolag",
+    "municipality": "Jönköping",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31861564",
+    "headline": "Informationsproducent inom försvarsmaktens ledningssystem",
+    "employer": "Combitech Aktiebolag",
+    "municipality": "Växjö",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31855665",
+    "headline": "We're looking for a Senior Data Platforms Engineer!",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Lund",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31855545",
+    "headline": "We're looking for a Data Platforms Engineer!",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Lund",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31853550",
+    "headline": "Dataanalytiker till spännande kunskapsmyndighet!",
+    "employer": "FORSKNINGSRÅDET F MILJÖ, AREELLA NÄRINGAR OCH SA",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31851382",
+    "headline": "Dataanalytiker med fokus på utveckling och visualisering",
+    "employer": "Statens Energimyndighet",
+    "municipality": "Eskilstuna",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31848111",
+    "headline": "Operativa analytiker till spaningssektionen, Region Väst",
+    "employer": "Polismyndigheten",
+    "municipality": "Göteborg",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31843742",
+    "headline": "Customer Journey Analyst Omnichannel",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Borås",
+    "occupation": "Webbanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31834337",
+    "headline": "Dataanalytiker",
+    "employer": "NDP IT AB",
+    "municipality": "Malmö",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31824819",
+    "headline": "Dataanalytiker inom BI",
+    "employer": "Agile Resources AB",
+    "municipality": "Malmö",
+    "occupation": "Datasäkerhetsansvarig",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31811764",
+    "headline": "Test & Learn Specialist with expertise in Statistics, Data Science",
+    "employer": "H & M Hennes & Mauritz GBC AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-03",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31797132",
+    "headline": "ANALYTIKER TILL TERRORISMSEKTIONEN VID MUST",
+    "employer": "Försvarsmakten",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-12-01",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31716496",
+    "headline": "Teknisk dataanalytiker till AI Center",
+    "employer": "REGION UPPSALA",
+    "municipality": "Uppsala",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-11",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31695076",
+    "headline": "Seniora dataanalytiker sökes!",
+    "employer": "Chas Visual Management AB",
+    "municipality": "Nacka",
+    "occupation": "Databasanalytiker",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-11-06",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31688236",
+    "headline": "Analytics/ML Engineer  - Data Team",
+    "employer": "Aira Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataanalytiker",
+    "occupation_field": "Försäljning, inköp, marknadsföring",
+    "publication_date": "2026-11-05",
+    "remote_work": null,
+    "matched_queries": [
+      "dataanalytiker"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31883667",
+    "headline": "Radar RF Design Engineer",
+    "employer": "Axis Communications Aktiebolag",
+    "municipality": "Lund",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31882465",
+    "headline": "Data & AI Operations Engineer",
+    "employer": "Etraveli Group AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31879460",
+    "headline": "Lead ASIC Verification Engineer",
+    "employer": "Swedium Global Services AB",
+    "municipality": "Solna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31879479",
+    "headline": "Senior ASIC Verification Engineer",
+    "employer": "Swedium Global Services AB",
+    "municipality": "Solna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31879443",
+    "headline": "Senior ASIC Verification Engineer",
+    "employer": "Swedium Global Services AB",
+    "municipality": "Solna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-21",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31875150",
+    "headline": "Senior Azure Architect",
+    "employer": "UNIK Resurs i Sverige AB",
+    "municipality": "Finspång",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31872429",
+    "headline": "Senior Power BI- och Fabric-konsult – Uppsala kommun, Uppsala",
+    "employer": "Lynqa AB",
+    "municipality": "Uppsala",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31862065",
+    "headline": "Är du Trafikverkets nya seniora systemutvecklare?",
+    "employer": "Trafikverket",
+    "municipality": "Borlänge",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31861637",
+    "headline": "Konsult inom Data Governance och Data Management | Stockholm",
+    "employer": "Ernst & Young Aktiebolag",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31860498",
+    "headline": "Dataingenjör (DevOps och driftsättning av AI-modeller)",
+    "employer": "Uppsala Universitet",
+    "municipality": "Uppsala",
+    "occupation": "Systemansvarig",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-16",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31854986",
+    "headline": "Systemingenjör till ReQuTech!",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Linköping",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-15",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31848173",
+    "headline": "Software Engineer: HVDC - Base Services and Warranty",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Ludvika",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31846423",
+    "headline": "Systemutvecklare med rollen leveransansvarig",
+    "employer": "Totalförsvarets plikt- och prövningsverk",
+    "municipality": "Karlstad",
+    "occupation": "Systemutvecklare/Programmerare",
+    "occupation_field": "Data/IT",
+    "publication_date": "2026-12-14",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31842834",
+    "headline": "Data Quality Engineer Master Data",
+    "employer": "Nordic Investin Group Aktiebolag",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31841675",
+    "headline": "Compliance Engineer",
+    "employer": "Skarp Rekrytering Öst AB",
+    "municipality": "Linköping",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-11",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31835583",
+    "headline": "Senior Data/Information Manager",
+    "employer": "NDP IT AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-10",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31831337",
+    "headline": "3rd Line Systemspecialist",
+    "employer": "MilDef Sweden AB",
+    "municipality": "Sigtuna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31831315",
+    "headline": "Dataingenjör/systemutvecklare till Utbildningsförvaltningen",
+    "employer": "Uppsala kommun",
+    "municipality": "Uppsala",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-09",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31821200",
+    "headline": "Master Data Expert",
+    "employer": "Aktiebolaget Tetra Pak",
+    "municipality": "Lund",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-07",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31818637",
+    "headline": "Integration engineer",
+    "employer": "DataBees AB",
+    "municipality": "Sollentuna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-05",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31818119",
+    "headline": "Senior Data/Information Manager",
+    "employer": "NDP IT AB",
+    "municipality": "Södertälje",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31816639",
+    "headline": "AI Software Engineer",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Västerås",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31813928",
+    "headline": "IT System Specialist – PLM till Globalt Industriföretag",
+    "employer": "Friday Väst AB",
+    "municipality": "Karlskrona",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-04",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31811946",
+    "headline": "Integration- och verifieringsingenjör till försvarsjätte",
+    "employer": "Framtiden i Sverige AB",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-12-03",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31783482",
+    "headline": "Solutions Specialist till Carcare",
+    "employer": "Academic Work Sweden AB",
+    "municipality": "Östersund",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31782614",
+    "headline": "Mainframe COBOL-utvecklare  Solna",
+    "employer": "Soros Consulting AB",
+    "municipality": "Solna",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31781046",
+    "headline": "IT/OT Solution Engineer",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Ludvika",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-26",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31771310",
+    "headline": "Jobba extra som Onsite-tekniker i Malmö!",
+    "employer": "StudentConsulting Sweden AB (publ)",
+    "municipality": "Malmö",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-24",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31747075",
+    "headline": "Data Engineering Manager",
+    "employer": "Avinode Aktiebolag",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31747029",
+    "headline": "Director of Data & AI",
+    "employer": "Avinode Aktiebolag",
+    "municipality": "Göteborg",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-18",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31724048",
+    "headline": "Software Engineer, Platform (Runtime)",
+    "employer": "Lovable Labs Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-12",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31708483",
+    "headline": "System Engineer  Technical Authority (Stockholm)",
+    "employer": "Soros Consulting AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-10",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31706215",
+    "headline": "BI Engineer",
+    "employer": "Gears of Leo AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-09",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31690389",
+    "headline": "Cybersecurity Engineer",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Västerås",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-05",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31670911",
+    "headline": "Ingenjörer för kommande uppdrag",
+    "employer": "NXT Interim Malmö AB",
+    "municipality": "Malmö",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-11-02",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31665478",
+    "headline": "SENIOR BACKEND ENGINEER, PLATFORM",
+    "employer": "Q Innovations Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-30",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31653420",
+    "headline": "R&D Senior SW Developer Engineer",
+    "employer": "Hitachi Energy Sweden AB",
+    "municipality": "Västerås",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-28",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31648453",
+    "headline": "Martech Engineer",
+    "employer": "Qred Bank AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-27",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31633713",
+    "headline": "Data Migration Specialist - Stockholm",
+    "employer": "Happy Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-22",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31633701",
+    "headline": "Senior konsult inom Data & Analytics  Stockholm",
+    "employer": "Happy Group AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-22",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31568108",
+    "headline": "AI Ops Engineer (Marketing)",
+    "employer": "Lovable Labs Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-07",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31568119",
+    "headline": "AI Ops Engineer (FBOS)",
+    "employer": "Lovable Labs Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-07",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31567965",
+    "headline": "AI Ops Engineer (People Team)",
+    "employer": "Lovable Labs Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-10-07",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  },
+  {
+    "id": "31481420",
+    "headline": "Area Lead",
+    "employer": "Lovable Labs Sweden AB",
+    "municipality": "Stockholm",
+    "occupation": "Dataingenjör",
+    "occupation_field": "Yrken med teknisk inriktning",
+    "publication_date": "2026-09-15",
+    "remote_work": null,
+    "matched_queries": [
+      "dataingenjör"
+    ],
+    "match_count": 1
+  }
+]
